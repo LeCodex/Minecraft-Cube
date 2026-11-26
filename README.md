@@ -1,3 +1,5 @@
+# This is obsolete! Go to [my MSE Set Hub](https://lecodex.github.io/sets/MIN) for an up-to-date version of the set
+
 # The Minecraft Cube
 
 A 360-card custom cube inspired by the popular video game.
